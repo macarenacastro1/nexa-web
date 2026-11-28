@@ -331,7 +331,7 @@ function Work() {
       <div className="v2-wrap">
         <Head icon="globe" kicker={L("Proyectos", "Projetos")} title={<>{L("Lo que", "O que")} <span className="v2-acc">{L("construimos", "construímos")}</span></>} text={L("El sistema con el que trabajamos todos los días y dos conceptos web de Nexa Experience.", "O sistema que usamos todos os dias e dois conceitos de site da Nexa Experience.")} />
         <div className="v2-work">
-          <a className="v2-work__card v2-work__card--os" href={href("/systems/")} data-r onClick={() => track("project_open", { project: "nexa-os", from: "home" })}>
+          <a className="v2-work__card v2-work__card--os" href={href("/nexa-os/")} data-r onClick={() => track("project_open", { project: "nexa-os", from: "home" })}>
             <div className="v2-work__img v2-work__img--os" aria-hidden><div className="v2-work__os" inert><Dashboard /></div><span className="v2-work__go">{L("Ver el sistema", "Ver o sistema")} <Icon n="arrow" size={14} /></span></div>
             <div className="v2-work__txt">
               <p className="v2-work__tag">{L("Sistema · Gestión comercial", "Sistema · Gestão comercial")}</p>

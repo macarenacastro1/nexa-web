@@ -31,4 +31,4 @@ export function pageMeta(lang: Lang, path: string, title: string, description: s
 }
 
 /** Rutas públicas e indexables (para el sitemap). */
-export const ROUTES = ["/", "/experience/", "/systems/", "/intelligence/", "/proyectos/", "/privacidad/"];
+export const ROUTES = ["/", "/experience/", "/systems/", "/nexa-os/", "/intelligence/", "/proyectos/", "/privacidad/"];

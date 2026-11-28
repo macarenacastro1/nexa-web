@@ -325,6 +325,9 @@ export default function DivisionPage({ k }: { k: Key }) {
                 <p className="lead">{c.demoLead}</p>
               </div>
               <Ghost><FitBox reserve={110}><SystemsDemo /></FitBox></Ghost>
+              <p style={{ textAlign: "center", marginTop: 28 }}>
+                <a className="btn btn--solid" href={href("/nexa-os/")}>{L("Recorrer Nexa OS por dentro", "Explorar o Nexa OS por dentro")} <span className="arr">→</span></a>
+              </p>
             </div>
           </section>
         )}
