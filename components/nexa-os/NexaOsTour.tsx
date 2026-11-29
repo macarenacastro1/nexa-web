@@ -58,7 +58,7 @@ const POSTS: { t: T2; c: string; img?: string; l: string; e: string; who: string
   { t: ["Reel · extracción", "Reel · extração"], c: "linear-gradient(160deg,#3f4a3a,#121611)", img: "/nexa-os/extraccion.jpg", l: "3,6 mil", e: "5,1%", who: "Tostado Café" },
   { t: ["Foto · producto", "Foto · produto"], c: "linear-gradient(160deg,#4a3c35,#16110e)", img: "/nexa-os/granos.jpg", l: "310", e: "1,2%", who: "Café Molino" },
   { t: ["Reel · tostado", "Reel · torra"], c: "linear-gradient(160deg,#2e3d4a,#0e1317)", img: "/nexa-os/tostado.jpg", l: "2,9 mil", e: "4,4%", who: "Grano Norte" },
-  { t: ["Historia · promo 2x1", "Story · promo 2x1"], c: "linear-gradient(160deg,#5a2e2e,#1a0d0d)", l: "1,4 mil", e: "2,8%", who: "La Esquina Bar" },
+  { t: ["Historia · latte art", "Story · latte art"], c: "linear-gradient(160deg,#5a2e2e,#1a0d0d)", img: "/nexa-os/latte.jpg", l: "1,4 mil", e: "2,8%", who: "La Esquina Bar" },
 ];
 const TRENDS: { t: T2; s: T2; v: string }[] = [
   { t: ["Reels “un día en la barra”", "Reels “um dia no balcão”"], s: ["Formato que más crece en tu rubro", "Formato que mais cresce no seu setor"], v: "+64%" },
