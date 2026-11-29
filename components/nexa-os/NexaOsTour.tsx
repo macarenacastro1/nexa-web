@@ -52,12 +52,12 @@ const COMP = [
   { name: "La Esquina Bar", ig: "5,2 mil", igd: "−1%", posts: "1 / sem", eng: "1,1%", g: "3,9", ads: false },
 ];
 
-const POSTS: { t: T2; c: string; l: string; e: string; who: string }[] = [
-  { t: ["Reel · detrás de barra", "Reel · atrás do balcão"], c: "linear-gradient(160deg,#5b3a24,#1b120c)", l: "4,8 mil", e: "6,2%", who: "Tostado Café" },
-  { t: ["Carrusel · menú de otoño", "Carrossel · menu de outono"], c: "linear-gradient(160deg,#7a5b2e,#2a1d0e)", l: "2,1 mil", e: "3,9%", who: "Grano Norte" },
-  { t: ["Reel · latte art", "Reel · latte art"], c: "linear-gradient(160deg,#3f4a3a,#121611)", l: "3,6 mil", e: "5,1%", who: "Tostado Café" },
-  { t: ["Foto · producto", "Foto · produto"], c: "linear-gradient(160deg,#4a3c35,#16110e)", l: "310", e: "1,2%", who: "Café Molino" },
-  { t: ["Reel · cliente habitual", "Reel · cliente fiel"], c: "linear-gradient(160deg,#2e3d4a,#0e1317)", l: "2,9 mil", e: "4,4%", who: "Grano Norte" },
+const POSTS: { t: T2; c: string; img?: string; l: string; e: string; who: string }[] = [
+  { t: ["Reel · detrás de barra", "Reel · atrás do balcão"], c: "linear-gradient(160deg,#5b3a24,#1b120c)", img: "/nexa-os/barra.jpg", l: "4,8 mil", e: "6,2%", who: "Tostado Café" },
+  { t: ["Carrusel · desayunos", "Carrossel · cafés da manhã"], c: "linear-gradient(160deg,#7a5b2e,#2a1d0e)", img: "/nexa-os/menu.jpg", l: "2,1 mil", e: "3,9%", who: "Grano Norte" },
+  { t: ["Reel · extracción", "Reel · extração"], c: "linear-gradient(160deg,#3f4a3a,#121611)", img: "/nexa-os/extraccion.jpg", l: "3,6 mil", e: "5,1%", who: "Tostado Café" },
+  { t: ["Foto · producto", "Foto · produto"], c: "linear-gradient(160deg,#4a3c35,#16110e)", img: "/nexa-os/granos.jpg", l: "310", e: "1,2%", who: "Café Molino" },
+  { t: ["Reel · tostado", "Reel · torra"], c: "linear-gradient(160deg,#2e3d4a,#0e1317)", img: "/nexa-os/tostado.jpg", l: "2,9 mil", e: "4,4%", who: "Grano Norte" },
   { t: ["Historia · promo 2x1", "Story · promo 2x1"], c: "linear-gradient(160deg,#5a2e2e,#1a0d0d)", l: "1,4 mil", e: "2,8%", who: "La Esquina Bar" },
 ];
 const TRENDS: { t: T2; s: T2; v: string }[] = [
@@ -233,7 +233,7 @@ export default function NexaOsTour() {
                     <div className="nos-posts">
                       {POSTS.map((p) => (
                         <div className="nos-post" key={p.t[0]}>
-                          <div className="ph" style={{ background: p.c }}><em>{p.who}</em>{t(p.t).split(" · ")[0]}</div>
+                          <div className="ph" style={{ background: p.img ? `center/cover url(${p.img})` : p.c }}><em>{p.who}</em><span className="fmt">{t(p.t).split(" · ")[0]}</span></div>
                           <div className="m"><span>♥ <b>{p.l}</b></span><span>{p.e}</span></div>
                         </div>
                       ))}

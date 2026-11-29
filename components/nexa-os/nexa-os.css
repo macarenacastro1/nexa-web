@@ -135,3 +135,8 @@
   .nos-posts{grid-template-columns:repeat(2,1fr)}
   .nos-step{grid-template-columns:100px 1fr 46px}
 }
+.nos-post .ph{align-content:end;justify-items:start;padding:10px}
+.nos-post .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 35%,transparent 60%,rgba(0,0,0,.55))}
+.nos-post .ph em,.nos-post .ph .fmt{z-index:1}
+.nos-post .ph .fmt{position:relative;display:inline-flex;align-items:center;gap:5px;color:#fff}
+.nos-post .ph .fmt::before{content:"▶";font-size:9px}
