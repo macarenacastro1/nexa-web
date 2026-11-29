@@ -47,7 +47,6 @@ export default function CleanHome({ variant = "light" }: { variant?: "light" | "
       <AllInOne />
       <Voices />
       <Process />
-      <Cta />
       <div className="v2-contact"><Contact /></div>
       <Footer />
     </div>
@@ -436,20 +435,6 @@ function Process() {
   );
 }
 
-function Cta() {
-  const L = useL();
-  return (
-    <section className="v2-sec v2-sec--tight">
-      <div className="v2-wrap">
-        <div className="v2-cta" data-r>
-          <h2>{L("¿Hablamos de tu proyecto?", "Vamos falar do seu projeto?")}</h2>
-          <p>{L("Contanos qué necesitás y te respondemos con una primera idea para tu negocio.", "Conte o que você precisa e respondemos com uma primeira ideia para o seu negócio.")}</p>
-          <a className="v2-btn v2-btn--light" href="#contacto" onClick={() => track("cta_click", { cta: "home_final" })}>{L("Hablemos de tu proyecto", "Vamos falar do seu projeto")} <Icon n="chev" size={15} /></a>
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function Footer() {
   const L = useL();

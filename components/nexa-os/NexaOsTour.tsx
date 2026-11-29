@@ -106,10 +106,12 @@ export default function NexaOsTour() {
   return (
     <section className="nos" aria-labelledby="nos-title">
       <div className="nos-wrap">
+        <a className="nos-back" href={href("/")}>← {L("Volver a Nexa", "Voltar para a Nexa")}</a>
         <div className="nos-head">
           <span className="nos-kick">Nexa OS · {L("Vista previa", "Prévia")}</span>
           <h1 id="nos-title">{L("Así se ve", "Assim é")} <em>{L("por dentro", "por dentro")}</em></h1>
           <p>{L("Es el sistema con el que manejamos Nexa. Recorrelo: buscá clientes, entendé qué les duele, mirá a la competencia y qué funciona en Instagram, todo en un mismo lugar.", "É o sistema que usamos para gerir a Nexa. Explore: encontre clientes, entenda as dores deles, veja a concorrência e o que funciona no Instagram, tudo num só lugar.")}</p>
+          <p className="nos-medida"><b>{L("Todo a tu medida.", "Tudo sob medida.")}</b> {L("Esta es una muestra: armamos tu sistema con los módulos que tu negocio necesite, ni más ni menos.", "Isto é uma amostra: montamos o seu sistema com os módulos que o seu negócio precisa, nem mais nem menos.")}</p>
         </div>
 
         <div className="nos-tabs-mob" role="tablist">
@@ -274,9 +276,13 @@ export default function NexaOsTour() {
           </div>
         </div>
 
+        <div className="nos-medida-band">
+          <b>{L("Tu sistema, a tu medida", "Seu sistema, sob medida")}</b>
+          <p>{L("¿Vendés productos, das turnos o manejás clientes? Elegimos juntos qué módulos sumar y lo adaptamos a cómo trabaja tu negocio.", "Vende produtos, agenda horários ou atende clientes? Escolhemos juntos quais módulos incluir e adaptamos ao jeito que o seu negócio trabalha.")}</p>
+        </div>
         <div className="nos-foot">
           <a className="p" href={`${href("/")}#contacto`} onClick={() => track("cta_click", { cta: "nexa_os_demo" })}>{L("Quiero un sistema así", "Quero um sistema assim")} →</a>
-          <a className="s" href={href("/systems/")}>{L("Ver Nexa Systems", "Ver Nexa Systems")}</a>
+          <a className="s" href={href("/")}>← {L("Volver a Nexa", "Voltar para a Nexa")}</a>
         </div>
         <p className="nos-note">{L("Vista previa con datos de ejemplo. En el sistema real los datos salen de Google, Instagram y tu propio CRM.", "Prévia com dados de exemplo. No sistema real os dados vêm do Google, do Instagram e do seu próprio CRM.")}</p>
       </div>
