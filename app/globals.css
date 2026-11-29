@@ -2044,3 +2044,9 @@ tr.low .ap-qty s { background: #e8890c; }
 .cmm i { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -.01em; color: #f0c7a8; }
 .cmm__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6cqw; }
 .cmm__grid svg { width: 100%; height: auto; filter: drop-shadow(0 .6cqw 1.2cqw rgba(20, 16, 12, .2)); }
+
+/* Cursor de Nexa en las demos: flecha azul + etiqueta "Nexa" (reemplaza el círculo y "probá vos") */
+.svc__ghost { width: 18px; height: 18px; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; display: block; }
+.svc__ghost::before { display: none; }
+.svc__ghost-arrow { position: absolute; left: 0; top: 0; filter: drop-shadow(0 2px 4px rgba(0,0,0,.35)); }
+.svc__ghost em { left: 14px; top: 16px; padding: 4px 11px; font-size: 12.5px; font-weight: 600; color: #fff; background: var(--blue); box-shadow: 0 4px 14px rgba(76,141,255,.35); }
