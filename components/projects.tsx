@@ -56,9 +56,16 @@ export function ProjectVisual({ k }: { k: string }) {
   if (k === "criscuolo")
     return (
       <div className="pj-vis pj-vis--cc">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/criscuolo/pack.jpg" alt="" loading="lazy" width={600} height={760} />
-        <span className="pj-vis__word" aria-hidden>Da fruta à xícara</span>
+        <video
+          src="/criscuolo/recorrido-v3.mp4"
+          poster="/criscuolo/recorrido-v3-poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          aria-label="Recorrido por la web de Criscuolo Coffee"
+        />
       </div>
     );
   return (
